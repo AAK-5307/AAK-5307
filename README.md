@@ -1,23 +1,4 @@
-<p align="center">
-  <a href="https://github.com/AAK-5307">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=602&text=Hello!%20I'm%20Ahmed" alt="Hello! I&#39;m Ahmed" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=900&height=44&lines=I'm%2017%20and%20going%20places.%20Don't%20doubt%20me%20without%20knowing%20me." alt="Typing headlines" />
-</p>
-
-### 🚀 About Me
-
-Software Developer studying at The Manchester College. I'm 17 and on placement with 2 companies, being Manchester Digital and Hippo Digital whilst building my own, Flowo, which will become a Technological Consultancy, focused on making ends meet for clients.  I'm solid at Python, HTML, CSS, C# and learning JavaScript.
-
-🔭 &nbsp;I'm currently working on **a project with the Department of Education**  
-🌱 &nbsp;I'm currently learning **JavaScript**  
-👯 &nbsp;I'm looking to collaborate on **anything really, reach out!**  
-💬 &nbsp;Ask me about **Python, C#, and coffee**  
-😄 &nbsp;Pronouns: **He/Him**  
-⚡ &nbsp;Fun fact: **I've got connections and I wanna make more (PS: Stats are wrong cause all my repo's are private)**
+# 👋 Hey, I'm Ahmed
 
 ### 🛠️ Tech Stack
 
@@ -46,24 +27,3 @@ Software Developer studying at The Manchester College. I'm 17 and on placement w
   <a href="mailto:ahmed.abdulkarim0000@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=AAK-5307&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AAK-5307&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AAK-5307&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
-### 💭 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
-
----
-<p align="center"><i>⭐️ From <a href="https://github.com/AAK-5307">AAK-5307</a></i></p>
