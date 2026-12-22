@@ -31,8 +31,8 @@
 ### 🌙 About Me
 
 - 🔮 Late-night builder crafting full-stack apps, data tools, and backend systems with **JavaScript**, **Python**, and **C# / .NET**
-- ⚡ Driven by curiosity — I love jumping into new tech, breaking things to see how they work, and shipping clean solutions
-- 🎨 Mixing logic with design using **Figma**, **Docker**, and modern web tooling
+- ⚡ Driven by curiosity — I love jumping into new tech, breaking things to see how they work, and building shit I don't understand haha
+- 🎨 Mixing logic with design using **Figma**, **Docker**, and a bunch of other things
 - 🌐 Explore my projects at **[ahmedabdulkarim.me](https://ahmedabdulkarim.me)**
 - 📫 Say hi anytime at **[ahmed.abdulkarim0000@gmail.com](mailto:ahmed.abdulkarim0000@gmail.com)**
 
