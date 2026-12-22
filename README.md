@@ -1,6 +1,6 @@
 <!-- Animated Midnight-Purple Waving Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0A1A,35:2E1065,70:7C3AED,100:C084FC&height=220&section=header&text=Hey%2C%20I'm%20Ahmed!&fontSize=54&fontColor=F5F3FF&animation=twinkling&fontAlignY=36&desc=Midnight%20Coder%20%E2%9A%A1%20Builder%20%E2%9A%A1%20Chaos%20Tamer&descAlignY=58&descSize=18" alt="Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0A1A,35:2E1065,70:7C3AED,100:C084FC&height=220&section=header&text=Hey%2C%20I'm%20Ahmed!&fontSize=54&fontColor=F5F3FF&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%2C%20Founder%2C%20Dev&descAlignY=58&descSize=18" alt="Header Banner" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
